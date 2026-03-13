@@ -28,7 +28,7 @@ export function Sidebar() {
   const { user, logout } = useAuth();
 
   return (
-    <div className="hidden md:flex flex-col w-64 bg-background border-r border-white/5 h-screen fixed top-0 left-0">
+    <div className="hidden md:flex flex-col w-64 bg-background border-r border-white/5 h-screen fixed top-0 left-0 z-50">
       <div className="p-6">
         <div className="flex items-center space-x-3 mb-10">
           <div className="w-10 h-10 rounded-xl bg-primary/20 flex items-center justify-center flex-shrink-0">
