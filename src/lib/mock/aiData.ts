@@ -69,7 +69,7 @@ export interface KPISummary {
 }
 
 // -----------------------------------------------------------
-// KPI SUMMARY (MSU Baroda Campus)
+// KPI SUMMARY (Parul University Campus)
 // -----------------------------------------------------------
 export const mockKPISummary: KPISummary = {
   // Today (partial day - 2pm reading)

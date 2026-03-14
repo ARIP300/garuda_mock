@@ -90,7 +90,7 @@ export const mockCampuses: Campus[] = [
   },
   {
     id: "campus_003",
-    name: "MSU Baroda",
+    name: "Parul University",
     location: "Sayajigunj, Vadodara",
     state: "Gujarat",
     lat: 22.3119,
@@ -102,7 +102,7 @@ export const mockCampuses: Campus[] = [
     wind_capacity_kw: 300,
     battery_capacity_kwh: 1200,
     admin_name: "Prof. Suresh Joshi",
-    admin_email: "energy@msubaroda.ac.in",
+    admin_email: "energy@paruluniversity.ac.in",
     status: "online",
   },
   {
@@ -125,7 +125,7 @@ export const mockCampuses: Campus[] = [
 ];
 
 // -----------------------------------------------------------
-// BUILDINGS (for campus_003 - MSU Baroda as default)
+// BUILDINGS (for campus_003 - Parul University as default)
 // -----------------------------------------------------------
 export const mockBuildings: Building[] = [
   { id: "bldg_001", campus_id: "campus_003", name: "Faculty of Technology & Engineering", type: "academic",   current_load_kw: 187.4, max_load_kw: 280,  occupancy_pct: 82, has_smart_meter: true,  priority: "high",     floor_count: 5 },

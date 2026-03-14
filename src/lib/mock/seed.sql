@@ -113,11 +113,11 @@ ALTER TABLE energy_readings REPLICA IDENTITY FULL;
 INSERT INTO campuses VALUES
   ('campus_001', 'IIT Gandhinagar',    'Palaj, Gandhinagar',      'Gujarat', 23.2156, 72.6369, 4200000, 3200,  1200, 500, 200, 800,  'Dr. Ramesh Patel',  'energy@iitgn.ac.in',     'online'),
   ('campus_002', 'NIT Surat',          'Athwalines, Surat',       'Gujarat', 21.1702, 72.8311, 3800000, 5100,  1450, 420, 180, 650,  'Dr. Priya Mehta',   'energy@svnit.ac.in',     'warning'),
-  ('campus_003', 'MSU Baroda',         'Sayajigunj, Vadodara',    'Gujarat', 22.3119, 73.1723, 6100000, 18000, 2100, 750, 300, 1200, 'Prof. Suresh Joshi','energy@msubaroda.ac.in', 'online'),
+  ('campus_003', 'Parul University',         'Waghodia, Vadodara',    'Gujarat', 22.2887, 73.3638, 6100000, 18000, 2100, 750, 300, 1200, 'Prof. Suresh Joshi','energy@paruluniversity.ac.in', 'online'),
   ('campus_004', 'PDEU Gandhinagar',   'Raisan, Gandhinagar',     'Gujarat', 23.1873, 72.6633, 2900000, 4200,  980,  380, 150, 550,  'Dr. Anita Shah',    'energy@pdeu.ac.in',      'online')
 ON CONFLICT (id) DO NOTHING;
 
--- SEED DATA - Buildings (MSU Baroda)
+-- SEED DATA - Buildings (Parul University)
 INSERT INTO buildings VALUES
   ('bldg_001','campus_003','Faculty of Technology & Engineering','academic',  187.4,280,82,true, 'high',    5),
   ('bldg_002','campus_003','Central Library',                    'library',   64.2, 90, 68,true, 'medium',  4),

@@ -13,10 +13,10 @@ export * from './aiData';
 export const mockCurrentUser = {
   id: "user_001",
   name: "Prof. Suresh Joshi",
-  email: "energy@msubaroda.ac.in",
+  email: "energy@paruluniversity.ac.in",
   role: "campus_admin" as "campus_admin" | "state_admin",
   campus_id: "campus_003",
-  campus_name: "MSU Baroda",
+  campus_name: "Parul University",
   avatar_initials: "SJ",
 };
 
