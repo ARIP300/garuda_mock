@@ -56,7 +56,7 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
       name: mockUserSelected.name,
       email: email || mockUserSelected.email, // Use typed email or fallback to mock
       role: mockUserSelected.role,
-      campusName: mockUserSelected.campus_name,
+      campusName: "Parul",
     };
     
     setUser(newUser);
